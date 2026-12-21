@@ -277,6 +277,17 @@
       margin: 0.75rem 0 1rem;
     }
 
+    /* ── SHORT STORIES ── */
+    .stories { background: #f4f7f4; border: 1px solid #dbe6dd; border-radius: 10px; padding: 2rem; }
+    .stories .book-content-col { justify-content: center; }
+    .green-btn { display: inline-block; background: #2e6b3e; color: #fff; font-weight: 700; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 5px; margin: 0.25rem 0 0.5rem; }
+    .green-btn:hover { background: #235330; }
+
+    .group-head { margin-bottom: 2.5rem; scroll-margin-top: 72px; }
+    .group-head .hero-title { font-size: clamp(2rem, 6vw, 3.4rem); }
+    .free-tag { display: inline-block; background: #2e6b3e; color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.15rem 0.55rem; border-radius: 3px; }
+    .flat img { max-width: 220px; margin: 0 auto; }
+
     /* ── NEWSLETTER ── */
     .newsletter {
       margin: 0.5rem auto 1rem;
@@ -365,6 +376,8 @@
 
       .nav-inner { height: 48px; padding: 0 1rem; }
       .nav-logo-text { font-size: 0.72rem; }
+      .nav-links { gap: 0.9rem; }
+      .nav-links a { font-size: 0.68rem; letter-spacing: 0.04em; white-space: nowrap; }
 
       .hero-title { letter-spacing: -0.02em; }
 
@@ -401,6 +414,7 @@
       </a>
     </div>
     <ul class="nav-links">
+      <li><a href="/free/">Free ebooks</a></li>
       <li><a href="contact.html">Contact HIFI</a></li>
     </ul>
   </div>
@@ -489,7 +503,7 @@
       <p class="book-cta"><strong>READY TO LIGHT UP ANOTHER ADVENTURE?</strong></p>
       <div class="store-section">
         <div class="store-row">
-          <span class="store-row-label"><strong>Download for <em><span class="orig-price">$4.20</span></em></strong> from one of these fine ebookstores:</span>
+          <span class="store-row-label"><strong>Download for $4.20</strong> from one of these fine ebookstores:</span>
           <div class="store-row-logos">
             <a href="https://www.amazon.com/gp/product/B07H42XHWR/" target="_blank"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
             <a href="https://www.barnesandnoble.com/w/mitey-morphic-flower-raiders-tom-sadira/1129487816?ean=2940161651438" target="_blank"><img src="images/nook.png" alt="Nook"></a>
@@ -541,7 +555,7 @@
       <p class="book-cta"><strong>CRAVING MORE ALREADY?</strong></p>
       <div class="store-section">
         <div class="store-row">
-          <span class="store-row-label"><strong>Download for <em><span class="orig-price">$4.20</span></em></strong> from one of these fine ebookstores:</span>
+          <span class="store-row-label"><strong>Download for $4.20</strong> from one of these fine ebookstores:</span>
           <div class="store-row-logos">
             <a href="https://www.amazon.com/Thrill-Blunt-Far-Chronicles-Book-ebook/dp/B07Q5H4F46/" target="_blank"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
             <a href="https://www.barnesandnoble.com/w/for-the-thrill-of-the-blunt-tom-sadira/1131420996?ean=2940161180297" target="_blank"><img src="images/nook.png" alt="Nook"></a>
@@ -585,7 +599,7 @@
       <p class="book-cta"><strong>SILENCE IS DEADLY. READ IT.</strong></p>
       <div class="store-section">
         <div class="store-row">
-          <span class="store-row-label"><strong>Download for <em><span class="orig-price">$4.20</span></em></strong> from one of these fine ebookstores:</span>
+          <span class="store-row-label"><strong>Download for $4.20</strong> from one of these fine ebookstores:</span>
           <div class="store-row-logos">
             <a href="https://www.amazon.com/gp/product/B08M9YGGK7" target="_blank"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
             <a href="https://www.barnesandnoble.com/w/silence-of-the-schwag-tom-sadira/1138256298?ean=2940162879503" target="_blank"><img src="images/nook.png" alt="Nook"></a>
@@ -629,7 +643,7 @@
       <p class="book-cta"><strong>WHO DID IT? FIND OUT.</strong></p>
       <div class="store-section">
         <div class="store-row">
-          <span class="store-row-label"><strong>Download for <em><span class="orig-price">$4.20</span></em></strong> from one of these fine ebookstores:</span>
+          <span class="store-row-label"><strong>Download for $4.20</strong> from one of these fine ebookstores:</span>
           <div class="store-row-logos">
             <a href="https://www.amazon.com/gp/product/B0CTSZC653" target="_blank"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
             <a href="https://www.barnesandnoble.com/w/murder-on-the-pineapple-express-tom-sadira/1144780333?ean=2940185503096" target="_blank"><img src="images/nook.png" alt="Nook"></a>
@@ -643,6 +657,246 @@
           <div class="store-row-logos">
             <a href="https://www.amazon.com/gp/product/B0CTSZC653" target="_blank"><img src="images/amazon-kindle-logo.png" alt="Amazon"></a>
             <a href="https://www.barnesandnoble.com/w/murder-on-the-pineapple-express-tom-sadira/1144780333" target="_blank"><img src="images/329371-1.png" alt="Barnes & Noble"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <!-- ── OMNIBUS ── -->
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/far-out-five">
+        <img src="images/far-out-five-cover.jpg" alt="Far Out Five! cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p class="book-title">
+        <a href="/far-out-five"><em>Far Out Five!</em></a> <em style="font-weight:400;color:#555">(Mega-Omnibus: Books 1 to 5)</em>
+      </p>
+      <div class="book-blurb">
+        <p><strong>The first five <em>Far Out Chronicles</em> books in one.</strong></p>
+        <p><em>The Joint of No Return</em>, <em>Invasion of the Doobie Snatchers</em>, <em>For the Thrill of the Blunt</em>, <em>The Silence of the Schwag</em> and <em>Murder on the Pineapple Express</em>.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label">Get <strong>the first five books</strong> on Kindle:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0DT74DC9P" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <!-- ── SHORT STORIES ── -->
+  <div class="group-head" id="stories">
+    <p class="hero-title">5 free short stories</p>
+    <p class="heading-h2">Horror, fantasy, sci-fi and satire. No signups, no hassle. 🖖</p>
+  </div>
+
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/red-awakening">
+        <img src="images/red-awakening-cover.jpg" alt="Red Awakening cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p><span class="free-tag">Free short story</span></p>
+      <p class="book-title">
+        <a href="/red-awakening"><em>Red Awakening</em></a> <em style="font-weight:400;color:#555">(A Martian Manifesto)</em>
+      </p>
+      <div class="book-blurb">
+        <p><strong>People of Earth, your presence here is neither requested nor welcome.</strong> A manifesto from the newly awakened inhabitants of the planet you once called Mars.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><strong>Download FREE</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0DWPPYKK9" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://play.google.com/store/books/details?id=pNRFEQAAQBAJ" target="_blank" rel="noopener"><img src="images/google.png" alt="Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/throne-of-jest">
+        <img src="images/throne-of-jest-cover.jpg" alt="Throne of Jest cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p><span class="free-tag">Free short story</span></p>
+      <p class="book-title">
+        <a href="/throne-of-jest"><em>Throne of Jest</em></a> <em style="font-weight:400;color:#555">(He Whom Laugheth Last)</em>
+      </p>
+      <div class="book-blurb">
+        <p>A troupe of traveling actors is summoned by a sadistic king to answer for their wildly popular, wildly treasonous plays. Their only shot at surviving the morrow: make the tyrant laugh.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><strong>Download FREE</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0DQVV3LKV" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://play.google.com/store/books/details?id=C-w4EQAAQBAJ" target="_blank" rel="noopener"><img src="images/google.png" alt="Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/dadquest">
+        <img src="images/dadquest-cover.jpg" alt="DadQuest cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p><span class="free-tag">Free short story</span></p>
+      <p class="book-title">
+        <a href="/dadquest"><em>DadQuest</em></a> <em style="font-weight:400;color:#555">(A Fantasy-Fueled Fiasco)</em>
+      </p>
+      <div class="book-blurb">
+        <p>A homeschooling dad turns his kids' lessons into a live-action RPG, then accidentally brings home a cursed book full of very real minions. For the record: the house did <em>not</em> burn down.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><strong>Download FREE</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0DP4CWKXM" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://play.google.com/store/books/details?id=52g0EQAAQBAJ" target="_blank" rel="noopener"><img src="images/google.png" alt="Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/christmas-variant">
+        <img src="images/christmas-variant-cover.jpg" alt="The Christmas Variant cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p><span class="free-tag">Free short story</span></p>
+      <p class="book-title">
+        <a href="/christmas-variant"><em>The Christmas Variant</em></a> <em style="font-weight:400;color:#555">(A Short Nightmare)</em>
+      </p>
+      <div class="book-blurb">
+        <p>A human virus reaches the North Pole and mutates in elf blood. On Christmas Eve, Santa and Mrs. Claus have to contain it before the sleigh spreads something worse than cheer.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><strong>Download FREE</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0BN9GS7SR" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://play.google.com/store/books/details?id=yMmdEAAAQBAJ" target="_blank" rel="noopener"><img src="images/google.png" alt="Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/blood-emoji">
+        <img src="images/blood-emoji-cover.jpg" alt="Blood Emoji cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p><span class="free-tag">Free short story</span></p>
+      <p class="book-title">
+        <a href="/blood-emoji"><em>Blood Emoji</em></a> <em style="font-weight:400;color:#555">(A Hexed Text)</em>
+      </p>
+      <div class="book-blurb">
+        <p>Bisbee, Arizona: bodies in a locked interrogation room at the sheriff's office, two more floating in an irrigation ditch, and the deputy who found them won't say a word about the donkey until he talks to his lawyer.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><strong>Download FREE</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0DS9FK85H" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://play.google.com/store/books/details?id=8AI-EQAAQBAJ" target="_blank" rel="noopener"><img src="images/google.png" alt="Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <!-- ── COLLECTION ── -->
+  <div class="book-section stories">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap" href="/a-few-before-were-through">
+        <img src="images/collection-cover-trim.png" alt="A Few Before We're Through, short story collection by Tom Sadira" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p class="book-title">
+        <a href="/a-few-before-were-through"><em>A Few Before We're Through</em></a> <em style="font-weight:400;color:#555">(17 short stories)</em>
+      </p>
+      <div class="book-blurb">
+        <p>The five freebies are just the sampler. The full collection has 12 more tales to fill your head with while you still have one.</p>
+        <p>A jealous beard. Two Martian rovers who fall in love. A vengeful witch slinging curses via text. And the end of the world, played mostly for laughs.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label">Get <strong>all 17 stories</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B0DP1GWJQP" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://play.google.com/store/books/details?id=kS51EQAAQBAJ" target="_blank" rel="noopener"><img src="images/google.png" alt="Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <!-- ── HAIKU ── -->
+  <div class="book-section">
+    <div class="book-cover-col">
+      <a class="book-cover-wrap flat" href="/haiku">
+        <img src="images/haku-cover.jpg" alt="Ha!ku cover" loading="lazy">
+      </a>
+    </div>
+    <div class="book-content-col">
+      <p class="book-title">
+        <a href="/haiku"><em>Ha!ku</em></a> <em style="font-weight:400;color:#555">(A Heap of Humorous Haiku)</em>
+      </p>
+      <div class="book-blurb">
+        <p><em>“If laughter is contagious, this collection is the vaccine.” ~ Maya Angelou’s ghost</em></p>
+        <p>Tom Sadira takes the traditional form of Japanese poetry known as haiku, flips it on its head, rolls it in a batter of absurdity, chops it into easily digestible morsels, then serves it alongside beautifully inked illustrations by Kendra Quinn.</p>
+        <p>Whether you’re a connoisseur of fine poetry or just someone looking to kill a few minutes in the bathroom, this modern take on the classic three line poem is bound to put a smile on your face.</p>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label">Get the <strong>ebook</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/B07SXSBWY8" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+          </div>
+        </div>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><em>Like the smell of paper?</em> Get the <strong>paperback</strong>:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/dp/1948588102" target="_blank" rel="noopener"><img src="images/amazon-kindle-logo.png" alt="Amazon"></a>
           </div>
         </div>
       </div>
@@ -675,7 +929,6 @@
   <p>2025 HIFI Press LLC · Arizona, USA</p>
   <nav class="footer-links">
     <a href="/about">About</a>
-    <a href="/terms-of-service">Terms of Service</a>
     <a href="/privacy-policy">Privacy Policy</a>
   </nav>
 </footer>

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For the Thrill of the Blunt by Tom Sadira (Far Out Chronicles, Book 3)</title>
+  <meta name="description" content="A hunt for the galaxy's elusive chocolate moose goes sour fast. Book 3 of the Far Out Chronicles.">
+  <link rel="canonical" href="https://hifipressbooks.com/ftb/">
+  <meta property="og:title" content="For the Thrill of the Blunt by Tom Sadira (Far Out Chronicles, Book 3)">
+  <meta property="og:description" content="A hunt for the galaxy's elusive chocolate moose goes sour fast. Book 3 of the Far Out Chronicles.">
+  <meta property="og:image" content="https://hifipressbooks.com/images/book3-cover.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #fff;
+      color: #404040;
+      font-family: 'DM Sans', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ── NAV ── */
+    .site-header {
+      border-bottom: 1px solid #e0e0e0;
+      padding: 0;
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 100;
+    }
+
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 52px;
+      padding: 0 2rem;
+    }
+
+    .nav-logo a {
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .nav-logo img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+
+    .nav-logo-text {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #404040;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #404040;
+    }
+
+    .nav-links a:hover { color: #000; }
+
+    /* ── MAIN ── */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+      text-align: center;
+    }
+
+    /* ── VISUALLY HIDDEN SEO H1 ── */
+    .seo-h1 {
+      position: absolute;
+      width: 1px; height: 1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+    }
+
+    /* ── HEADINGS ── */
+    .heading-h1 {
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 700;
+      line-height: 1.35;
+      color: #000;
+      margin-bottom: 0.75rem;
+    }
+
+    .heading-h1 a { text-decoration: none; color: inherit; }
+    .heading-h1 a:hover { text-decoration: underline; }
+
+    /* Big fluid hero title — fills available width */
+    .hero-title {
+      font-size: clamp(2.4rem, 8vw, 5.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: #000;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .heading-h2 {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-weight: 600;
+      line-height: 1.4;
+      color: #000;
+      margin-bottom: 1rem;
+    }
+
+    .heading-h2 a { text-decoration: none; color: inherit; }
+    .heading-h2 a:hover { text-decoration: underline; }
+
+    /* Book title — green, bold, stands out */
+    .book-title {
+      font-size: clamp(1.25rem, 2.8vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.3;
+      color: #2e6b3e;
+      margin-bottom: 0.75rem;
+    }
+
+    .book-title a { font-style: italic; text-decoration: none; color: inherit; }
+    .book-title a:hover { text-decoration: underline; }
+    .book-title em { font-style: normal; } /* series label not italic */
+
+    /* Strikethrough original price */
+    .orig-price {
+      text-decoration: line-through;
+      opacity: 0.55;
+      font-weight: 400;
+    }
+
+    /* ── BOOK LAYOUT — two-col on desktop ── */
+    .book-section {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 2.5rem;
+      text-align: left;
+      margin-bottom: 0.5rem;
+    }
+
+    .book-cover-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .book-cover-wrap {
+      display: block;
+      width: 100%;
+    }
+
+    .book-cover-wrap img {
+      width: 100%;
+      height: auto;
+    }
+
+    .book-content-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      min-width: 0; /* prevent grid blowout */
+    }
+
+    /* ── BOOK BLURB ── */
+    .book-blurb {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: #404040;
+      margin-bottom: 1.25rem;
+    }
+
+    .book-blurb p { margin-bottom: 0.6rem; }
+    .book-blurb p:last-child { margin-bottom: 0; }
+
+    /* ── STORE ROWS ── */
+    .store-section {
+      margin-top: 0.75rem;
+      padding-top: 0.6rem;
+    }
+
+    /* Label stacked above logos */
+    .store-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .store-row-label {
+      font-size: 0.88rem;
+      color: #000;
+      line-height: 1.4;
+    }
+
+    .store-row-logos {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .store-row-logos a {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .store-row-logos img {
+      height: clamp(40px, 5.5vw, 50px);
+      width: auto;
+      display: block;
+      border-radius: 5px;
+    }
+
+    .store-btn-text {
+      display: inline-flex;
+      align-items: center;
+      padding: 0 1rem;
+      border: 1.5px solid #404040;
+      border-radius: 5px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #404040;
+      height: clamp(40px, 5.5vw, 50px);
+      white-space: nowrap;
+    }
+
+    .store-btn-text:hover { background: #f5f5f5; }
+
+    /* ── CTA ABOVE STORE ROWS — same fluid trick as hero ── */
+    .book-cta {
+      font-size: clamp(1.5rem, 6vw, 2.2rem);
+      font-weight: 700;
+      color: #000;
+      margin-bottom: 0.5rem;
+      line-height: 1.15;
+    }
+
+    /* ── DIVIDERS ── */
+    .section-break {
+      border: none;
+      border-top: 1px solid #e0e0e0;
+      margin: 3rem 0;
+    }
+
+    /* ── PULL QUOTE ── */
+    .pull-quote {
+      font-size: 1.05rem;
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.5;
+      color: #000;
+      margin: 0.75rem 0 1rem;
+    }
+
+    /* ── SHORT STORIES ── */
+    .stories { background: #f4f7f4; border: 1px solid #dbe6dd; border-radius: 10px; padding: 2rem; }
+    .stories .book-content-col { justify-content: center; }
+    .green-btn { display: inline-block; background: #2e6b3e; color: #fff; font-weight: 700; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 5px; margin: 0.25rem 0 0.5rem; }
+    .green-btn:hover { background: #235330; }
+
+    /* ── NEWSLETTER ── */
+    .newsletter {
+      margin: 0.5rem auto 1rem;
+      max-width: 560px;
+    }
+
+    .newsletter-body {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #000;
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+
+    .newsletter-form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      max-width: 360px;
+      margin: 0 auto 1rem;
+    }
+
+    .newsletter-form input[type="email"] {
+      width: 100%;
+      padding: 0.6rem 1rem;
+      border: 1px solid #ccc;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      text-align: center;
+      color: #404040;
+      outline: none;
+      border-radius: 2px;
+    }
+
+    .newsletter-form input[type="email"]:focus { border-color: #888; }
+
+    .newsletter-form button {
+      padding: 0.6rem 2rem;
+      background: #404040;
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+
+    .newsletter-form button:hover { background: #222; }
+    .newsletter-thanks { display: none; font-weight: 700; margin-bottom: 0.75rem; }
+    .newsletter-whitelist { font-size: 0.9rem; line-height: 1.6; text-align: center; }
+    .newsletter-whitelist a { font-weight: 700; text-decoration: underline; }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid #e0e0e0;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #888;
+      line-height: 2;
+    }
+
+    footer a { color: #888; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    /* Mobile-only line breaks */
+    .mobile-br { display: none; }
+    @media (max-width: 680px) {
+      .mobile-br { display: block; }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 680px) {
+      main { padding: 1.25rem 1rem 3rem; }
+
+      .nav-inner { height: 48px; padding: 0 1rem; }
+      .nav-logo-text { font-size: 0.72rem; }
+      .nav-links { gap: 0.9rem; }
+      .nav-links a { font-size: 0.68rem; letter-spacing: 0.04em; white-space: nowrap; }
+
+      .hero-title { letter-spacing: -0.02em; }
+
+      .book-section {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        text-align: center;
+      }
+
+      .book-cover-col {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+
+      .book-content-col { text-align: left; }
+      .book-blurb { font-size: 0.95rem; }
+
+      .store-row-label { font-size: 0.85rem; }
+      .store-row-logos { gap: 6px; }
+      .store-row-logos img { height: 38px; }
+      .store-btn-text { height: 38px; font-size: 0.7rem; }
+    }
+
+    .book-section { margin-top: 1rem; }
+    h1.book-title { margin-top: 0; }
+    /* ── BOOK CARDS: the whole card is the link. Rows on phones, covers on top on wider screens ── */
+    .cards-head { font-size: clamp(1.3rem, 4.5vw, 1.7rem); font-weight: 700; line-height: 1.2; color: #000; margin-bottom: 1rem; }
+    .cards { display: grid; gap: 0.75rem; text-align: left; }
+    .cards + .cards { margin-top: 0.75rem; }
+    .card { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 1rem; align-items: center; padding: 0.85rem; background: #f4f7f4; border: 1px solid #dbe6dd; border-radius: 12px; color: #404040; text-decoration: none; -webkit-tap-highlight-color: rgba(46,107,62,0.15); }
+    .card img { width: 100%; height: auto; border-radius: 3px; }
+    .card span { display: block; }
+    .card-line { font-size: 0.95rem; line-height: 1.4; }
+    .card-title { font-size: 1.2rem; font-weight: 700; font-style: italic; line-height: 1.25; color: #2e6b3e; margin: 0.15rem 0 0.6rem; }
+    .card .card-btn { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.5rem 1rem; background: #2e6b3e; color: #fff; font-weight: 700; line-height: 1.2; text-align: center; border-radius: 6px; }
+    .card:hover .card-btn { background: #235330; }
+    .card:active { background: #e6eee7; }
+    .card:focus-visible { outline: 3px solid #2e6b3e; outline-offset: 2px; }
+    @media (min-width: 681px) {
+      .card { grid-template-columns: 170px minmax(0, 1fr); gap: 1.75rem; padding: 1.5rem; }
+      .card .card-btn { display: inline-flex; padding: 0.6rem 1.5rem; }
+      .card-line { font-size: 1rem; }
+      .card-title { font-size: 1.5rem; }
+      .cards.row { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+      .cards.row .card { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 0.9rem; padding: 0.9rem; align-items: stretch; }
+      .cards.row .card-text { display: flex; flex-direction: column; }
+      .cards.row .card-line { font-size: 0.85rem; }
+      .cards.row .card-title { font-size: 1.1rem; }
+      .cards.row .card-btn { display: flex; margin-top: auto; padding: 0.5rem; }
+    }
+    .prose { max-width: 640px; margin: 0 auto; text-align: left; }
+    .prose h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.15; color: #000; margin-bottom: 1rem; }
+    .prose h2 { font-size: 1.15rem; color: #2e6b3e; margin: 1.75rem 0 0.25rem; }
+    .prose p, .prose ul { margin-bottom: 0.9rem; }
+    .prose ul { padding-left: 1.2rem; }
+    .portrait { max-width: 260px; border-radius: 6px; margin: 0 auto 1.5rem; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="site-header">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <a href="/">
+        <img src="../images/HIFI_v2.png" alt="HIFI Press Books logo">
+        <span class="nav-logo-text">HIFI Press Books</span>
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/free/">Free ebooks</a></li>
+      <li><a href="/contact.html">Contact HIFI</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <div class="book-section">
+    <div class="book-cover-col">
+      <div class="book-cover-wrap">
+        <img src="../images/book3-cover.png" alt="For the Thrill of the Blunt cover">
+      </div>
+    </div>
+    <div class="book-content-col">
+      <h1 class="book-title"><em>For the Thrill of the Blunt</em> <em style="font-weight:400;color:#555">(Far Out Chronicles: Book 3)</em>
+      </h1>
+      <div class="book-blurb">
+        <p><strong>Being captain of a gigantic, living spaceship that runs on marijuana can result in an extreme case of the munchies.</strong> After a few days of living off vegetarian fare, Charlie Hong craves one of the few things the <em>Starseed</em> won't provide: meat.</p>
+        <p>After striking a secret deal with a seductive and mysterious member of his crew, Charlie enlists an experienced hunting guide and sets out to hunt one of the galaxy's most delicious prey—the elusive and rare chocolate moose. When their trip quickly turns sour, Charlie and his crew must find a way to survive in a world where everyone—especially stoners with no survival skills—becomes prey.</p>
+      </div>
+      <p class="book-cta"><strong>CRAVING MORE ALREADY?</strong></p>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><strong>Download for $4.20</strong> from one of these fine ebookstores:</span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/Thrill-Blunt-Far-Chronicles-Book-ebook/dp/B07Q5H4F46/" target="_blank"><img src="../images/amazon-kindle-logo.png" alt="Amazon Kindle"></a>
+            <a href="https://www.barnesandnoble.com/w/for-the-thrill-of-the-blunt-tom-sadira/1131420996?ean=2940161180297" target="_blank"><img src="../images/nook.png" alt="Nook"></a>
+            <a href="https://books.apple.com/us/book/for-the-thrill-of-the-blunt/id1459666416" target="_blank"><img src="../images/Apple-Books-Logo.png" alt="Apple Books"></a>
+            <a href="https://play.google.com/store/books/details/Tom_Sadira_For_the_Thrill_of_the_Blunt?id=9f2RDwAAQBAJ" target="_blank"><img src="../images/google.png" alt="Google Play"></a>
+            <a href="https://www.kobo.com/us/en/ebook/for-the-thrill-of-the-blunt" target="_blank"><img src="../images/Kobo-80-Rakuten.png" alt="Kobo"></a>
+          </div>
+        </div>
+      </div>
+      <div class="store-section">
+        <div class="store-row">
+          <span class="store-row-label"><em>Like the smell of paper?</em> Get the <strong>paperback</strong> for <em>$12.95:</em></span>
+          <div class="store-row-logos">
+            <a href="https://www.amazon.com/Thrill-Blunt-Far-Out-Chronicles/dp/1948588072/" target="_blank"><img src="../images/amazon-kindle-logo.png" alt="Amazon"></a>
+            <a href="https://www.barnesandnoble.com/w/for-the-thrill-of-the-blunt-tom-sadira/1131420996" target="_blank"><img src="../images/329371-1.png" alt="Barnes & Noble"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-break">
+
+  <div class="cards">
+    <a class="card" href="/sos/">
+      <img src="../images/book4-cover.png" alt="The Silence of the Schwag cover">
+      <span class="card-text">
+        <span class="card-line">Finished this one? Next is Book 4.</span>
+        <span class="card-title">The Silence of the Schwag</span>
+        <span class="card-btn">Keep going for $4.20</span>
+      </span>
+    </a>
+  </div>
+
+  <hr class="section-break">
+
+  <!-- ── NEWSLETTER ── -->
+  <div class="newsletter">
+    <p class="newsletter-body">
+      Sign up for the HIFI Press newsletter and get cool stuff:<br>
+      • <strong>Monthly short stories</strong> for special internet buds like you 🖖<br>
+      • Exclusive <strong>sneak peeks &amp; early access</strong> to new <em>Far Out</em> adventures
+    </p>
+    <div class="newsletter-form">
+      <input type="email" id="nl-email" placeholder="Email Address" aria-label="Email address">
+      <button type="button" onclick="handleSubscribe()">Subscribe</button>
+    </div>
+    <p class="newsletter-thanks" id="newsletter-thanks"><strong>Thanks!</strong> In a few moments you'll receive a confirmation email.</p>
+    <p class="newsletter-whitelist">
+      <strong>Visit our <a href="/whitelist">Whitelist Instructions page</a> to make sure you see our emails in your inbox.</strong>
+    </p>
+  </div>
+
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <p>2025 HIFI Press LLC · Arizona, USA</p>
+  <nav class="footer-links">
+    <a href="/about">About</a>
+    <a href="/privacy-policy">Privacy Policy</a>
+  </nav>
+</footer>
+
+<script>
+  function handleSubscribe() {
+    const input = document.getElementById('nl-email');
+    if (!input.value || !input.value.includes('@')) {
+      input.focus();
+      input.style.borderColor = '#c00';
+      return;
+    }
+    const url = 'https://preview.mailerlite.io/forms/822312/185673931995219199/share?email=' + encodeURIComponent(input.value);
+    window.open(url, '_blank');
+  }
+</script>
+
+</body>
+</html>
